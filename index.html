@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <meta name="theme-color" content="#090909" />
+ <meta name="description" content="A little birthday world made especially for Chitti." />
+ <title>For Chitti | A Birthday Surprise</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ <div class="ambient ambient-one"></div>
+ <div class="ambient ambient-two"></div>
+ <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+ <header class="topbar">
+ <a class="brand" href="#home" aria-label="Back to top"><span class="brand-mark">✦</span> A LITTLE SURPRISE</a>
+ </header>
+
+ <main>
+ <section class="hero section page active" id="home">
+ <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+ <p class="eyebrow reveal">A LITTLE SOMETHING, MADE WITH LOVE</p>
+ <div class="hero-star">✦</div>
+ <h1 class="hero-title reveal">For someone<br><em>one of a kind.</em></h1>
+ <p class="hero-copy reveal">Chitti, there is a little world waiting for you.<br>Take a breath, turn the page, and enjoy your surprise.</p>
+ <button class="gold-button reveal" id="open-surprise" type="button">Open your birthday surprise <span>↗</span></button>
+
+ </section>
+
+ <section class="birthday section page" id="birthday">
+ <div class="section-kicker">TODAY IS ALL ABOUT YOU</div>
+ <div class="gold-line"></div>
+ <h2 class="birthday-heading">HAPPY<br><span>BIRTHDAY</span><b>✦</b></h2>
+ <p class="birthday-to">DEAR CHITTI</p>
+ <p class="message main-message">May your life be filled with beautiful beginnings, unexpected happiness, endless laughter, and people who make your heart feel at home. You deserve every little good thing this world has to offer.</p>
+ <div class="quote-card">
+ <span class="quote-mark">“</span>
+ <p>Some people make ordinary days feel special. Today, we celebrate the wonderful person you are.</p>
+ <span class="quote-credit">— A WISH FROM </span>
+ </div>
+ <img class="birthday-feature-photo" src="images/photo 1.jpeg" alt="A special photo of Chitti" />
+ <button class="gold-button page-next" data-next="gallery" type="button">Continue to photos →</button>
+ </section>
+
+ <section class="gallery-section section page" id="gallery">
+ <div class="section-kicker">A FEW MOMENTS TO KEEP</div>
+ <h2 class="section-title">Little pieces of <em>happiness.</em></h2>
+ <p class="section-intro">Every picture holds a moment. Every moment holds a story.</p>
+ <div class="gallery" id="gallery-grid">
+ <button class="photo-card photo-large" data-photo="0" type="button"><img src="images/photo 1.jpeg" alt="Memory one" /><span class="photo-caption">A memory to treasure ✨</span></button>
+ <button class="photo-card" data-photo="1" type="button"><img src="images/photo 2.jpeg" alt="Memory two" /><span class="photo-caption">One of those happy days</span></button>
+ <button class="photo-card" data-photo="2" type="button"><img src="images/photo 3.png" alt="Memory three" /><span class="photo-caption">A moment worth keeping</span></button>
+ </div>
+ <p class="tiny-hint">Tap any photo to view it larger. Tap any photo to view it larger. One of your photos also appears softly in the birthday-page background.</p>
+ <button class="gold-button page-next" data-next="gift" type="button">Continue to your gift →</button>
+ </section>
+
+ <section class="gift-section section page" id="gift">
+ <div class="section-kicker">THERE'S MORE...</div>
+ <h2 class="section-title">A little gift, <em>just for you.</em></h2>
+ <p class="section-intro">Something is tucked inside. Go on, open it.</p>
+ <button class="gift-wrap" id="gift-box" type="button" aria-label="Open the surprise gift">
+ <span class="gift-glow"></span><span class="gift-lid"></span><span class="gift-box"></span><span class="gift-ribbon-v"></span><span class="gift-ribbon-h"></span><span class="gift-bow">∞</span>
+ </button>
+ <p class="gift-instruction" id="gift-instruction">TAP THE GIFT TO OPEN</p>
+ <div class="gift-message" id="gift-message" hidden>
+ <span class="gift-message-star">✦</span>
+ <h3>A wish from my heart</h3>
+ <p>Chitti, never forget how much light you bring into the lives around you. Keep smiling, keep dreaming, and never stop being wonderfully you. You are truly appreciated.</p>
+ </div>
+ <button class="gold-button page-next" data-next="memories" type="button">Continue to memories →</button>
+ </section>
+
+ <section class="memories-section section page" id="memories">
+ <div class="section-kicker">THE MOMENTS THAT MATTER</div>
+ <h2 class="section-title">Our beautiful <em>memories.</em></h2>
+ <p class="section-intro">A tiny timeline for the moments that deserve a place in our hearts.</p>
+ <div class="timeline">
+ <article class="timeline-item"><span class="timeline-dot">01</span><div><p class="timeline-label">A BEGINNING</p><h3>The day a memory began</h3><p>Some connections become special without even trying. This is a little reminder of that.</p></div></article>
+ <article class="timeline-item"><span class="timeline-dot">02</span><div><p class="timeline-label">THE HAPPY TIMES</p><h3>Smiles we won't forget</h3><p>All the laughter, silly moments, and little things that made the days brighter.</p></div></article>
+ <article class="timeline-item"><span class="timeline-dot">03</span><div><p class="timeline-label">MORE TO COME</p><h3>The story continues</h3><p>May the next chapters bring new adventures, lovely surprises, and countless reasons to smile.</p></div></article>
+ </div>
+ <button class="gold-button page-next" data-next="final" type="button">One last page →</button>
+ </section>
+
+ <section class="final-section section page" id="final">
+ <div class="final-sparkle">✧</div>
+ <p class="section-kicker">ONE LAST THING, CHITTI</p>
+ <h2 class="final-title">You make this world<br><em>a little brighter.</em></h2>
+ <p class="final-copy">Your next chapter deserves big dreams, genuine smiles, beautiful memories and all the happiness your heart can hold. Keep shining, Chitti — the best is yet to come! ✨</p>
+ <div class="quote-card final-trending-quote">
+ <span class="quote-mark">“</span>
+ <p>Make a wish, take the leap, and let this new year of life be your main-character era. More life, more laughter, more unforgettable moments!</p>
+ <span class="quote-credit">A LITTLE REMINDER FOR YOUR NEW CHAPTER</span>
+ </div>
+ <p class="signature">Always cheering for you — ✨</p>
+ <button class="gold-button final-button" id="one-more" type="button">One more surprise <span>♥</span></button>
+ <div class="hidden-note" id="hidden-note" hidden>
+ <div class="gold-line"></div>
+ <p class="hidden-note-title">A tiny secret just for you...</p>
+ <p>Out of all the things I could wish for you, I wish you this: may you always see yourself through the kind eyes of the people who care about you. You are enough, you are valued, and you deserve a beautiful life. Happy Birthday, Chitti! ❤️</p>
+ <div class="gold-line"></div>
+ </div>
+ </section>
+ </main>
+
+ <footer>MADE WITH ♡ BY <span>✦</span></footer>
+
+ <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+ <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close photo">×</button>
+ <button class="lightbox-arrow prev" id="photo-prev" type="button" aria-label="Previous photo">‹</button>
+ <img id="lightbox-image" src="" alt="Selected memory" />
+ <button class="lightbox-arrow next" id="photo-next" type="button" aria-label="Next photo">›</button>
+ <p id="lightbox-caption"></p>
+ </div>
+
+ <script src="script.js"></script>
+</body>
+</html>
