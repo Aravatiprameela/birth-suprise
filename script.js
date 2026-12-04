@@ -10,9 +10,9 @@ const PERSONAL = {
 };
 
 const photoFiles = [
- "images/photo 1.jpeg",
- "images/photo 2.jpeg",
- "images/photo 3.png"
+ "photo 1.jpeg",
+ "photo 2.jpeg",
+ "photo 3.png"
 ];
 
 const openButton = document.getElementById("open-surprise");
